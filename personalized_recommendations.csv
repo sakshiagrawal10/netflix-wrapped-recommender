@@ -1,0 +1,16 @@
+Rank,MovieID,Title,Genre,Director,IMDBRating,RecommendationScore
+1,3965,Abdo Mota,"Action & Adventure, Dramas, International Movies",Unknown Director,5.5,0.287
+2,4887,Kuppivala,"Dramas, International Movies, Romantic Movies",Suresh Pillai,6.7,0.2684
+3,5889,The Sinking Of Van Der Wijck,"Dramas, International Movies, Romantic Movies",Sunil Soraya,8.4,0.2674
+4,3725,Umrika,"Dramas, Independent Movies, International Movies",Prashant Nair,6.8,0.2502
+5,5397,Sadece Sen,"Dramas, International Movies, Romantic Movies",Hakan Yonat,5.8,0.2439
+6,4936,Little Dragon Maiden,"Action & Adventure, International Movies, Romantic Movies",Hua Shan,6.8,0.2427
+7,5659,The Bund,"Action & Adventure, Dramas, International Movies",Unknown Director,9.0,0.2419
+8,287,2 Weeks in Lagos,"Dramas, International Movies, Romantic Movies",Kathryn Fasegha,7.2,0.2418
+9,4483,Fakta Ladh Mhana,"Action & Adventure, Dramas, International Movies",Sanjay Jadhav,7.5,0.24
+10,4567,Ghayal,"Action & Adventure, Dramas, International Movies",Rajkumar Santoshi,6.4,0.2357
+11,128,Krishna Cottage,"Action & Adventure, Horror Movies, International Movies",Santram Varma,8.6,0.2337
+12,4479,Eyyvah Eyyvah 2,"Comedies, International Movies, Romantic Movies",Hakan Algül,7.6,0.2332
+13,3587,One 2 Ka 4,"Action & Adventure, Comedies, Dramas",Shashilal K. Nair,7.1,0.2319
+14,2942,Needhi Singh,"Action & Adventure, Dramas, International Movies",Jaivi Dhanda,7.7,0.2304
+15,5361,Rivaaz,"Dramas, Independent Movies, International Movies",Ashok Nanda,7.7,0.2256

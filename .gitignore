@@ -1,0 +1,12 @@
+# Python Cache
+__pycache__/
+*.py[cod]
+*$*.py
+
+# System & OS Files
+.DS_Store
+Thumbs.db
+
+# Power BI Temp Files
+*.pbix.tmp
+*.pbit.tmp
